@@ -1,6 +1,6 @@
 # VTT de descente
 
-Version : 1.0.0 (2026-12-25)
+Version : 1.0.1 (2026-12-25)
 
 Ancien nom : Downhill Riders.
 
@@ -11,10 +11,10 @@ VTT de descente freestyle façon Descenders : pistes générées à partir d'une
 Aucune installation, aucun build : servir le dossier `public/web/` et ouvrir `loisirs/vtt-descente/`.
 
 ```bash
-npx --yes http-server . -p 5180 -c-1 -o
+python -m http.server 8000
 ```
 
-puis http://localhost:5180/loisirs/vtt-descente/
+puis http://localhost:8000/loisirs/vtt-descente/
 
 ## Commandes
 
